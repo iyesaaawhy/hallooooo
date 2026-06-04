@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hadiah Untuk Kamu ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fa3);
+}
+
+.card{
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}
+
+p{
+    color:#555;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#gift{
+    display:none;
+    margin-top:20px;
+    animation:pop .5s ease;
+}
+
+#gift h2{
+    color:#ff4d6d;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(0);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>     ❤️ hallo orang ❤️     </h1>
+
+    <p>
+        btw aku ada sesuatu nih.. kepo? coba buka!
+    </p>
+
+    <button onclick="openGift()">Buka Hadiah 🎁</button>
+
+    <div id="gift">
+        <h2>🌹 duaawrrr 🌹</h2>
+        <p>
+            dasar nur reseeeeeee
+        </p>
+        <h1> 😂😂😂 </h1>
+    </div>
+</div>
+
+<script>
+function openGift(){
+    document.getElementById("gift").style.display = "block";
+}
+</script>
+
+</body>
+</html>
